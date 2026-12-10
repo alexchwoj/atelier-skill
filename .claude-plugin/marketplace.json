@@ -6,9 +6,9 @@
     {
       "name": "atelier",
       "source": "./atelier",
-      "description": "Design and build websites that look designed, not generated: a studio from one idea, 1,200+ proven prompts, 300+ design systems, motion, palettes, fonts and visual checks.",
+      "description": "Design and build websites that look designed, not generated: a studio from one idea, 1,200+ proven prompts, 300+ design systems, motion, motion-graphics videos, palettes, fonts and visual checks.",
       "category": "design",
-      "tags": ["design", "frontend", "ui", "landing-page", "motion"]
+      "tags": ["design", "frontend", "ui", "landing-page", "motion", "motion-graphics", "video"]
     }
   ]
 }

@@ -34,6 +34,8 @@ Ordered by value; five to seven suggestions per app at most, fewer per screen. T
 
 ## Mode 4: brand (logo, wordmark, hero, intro, Lottie)
 
+When the deliverable is a video file (a product demo, an explainer, a promo or teaser, B-roll, a sound pass), use the Video route instead: `routes/video.md` and the guide it names. This mode is for motion that plays on a page or ships as SVG or Lottie.
+
 1. Read `motion/brand.md`. Find the move in the mark (§ 1) and write it as one sentence.
 2. **Write the beat sheet and get it approved before code** (acts, tempo, holds, carrier of each handoff). On a headless run, state it in the handoff instead.
 3. Build the last frame first: it is the poster, the reduced-motion state and the thumbnail.

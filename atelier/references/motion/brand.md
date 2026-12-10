@@ -127,7 +127,7 @@ window.__timeline = {
 
 - **On a page load,** brand motion is short: a logo or hero entrance finishes within about 1.2s and never gates the content or the first click. It plays once per session (`sessionStorage`), not on every navigation.
 - **A 3 to 10s intro** is its own piece: a product video, a launch section the visitor scrolls to, a splash inside an app the first time only. It has a visible skip or pause control and never sits between a visitor and the page.
-- **As a file:** inline SVG with CSS (the default on the web); a standalone `.svg` with its own `<style>` and a reduced-motion media query inside (works in `<img>`); Lottie when the motion must ship to native apps or a designer will keep editing it (`motion/lottie.md`); a video rendered from the seekable timeline for social and decks.
+- **As a file:** inline SVG with CSS (the default on the web); a standalone `.svg` with its own `<style>` and a reduced-motion media query inside (works in `<img>`); Lottie when the motion must ship to native apps or a designer will keep editing it (`motion/lottie.md`); a video rendered from the seekable timeline for a short sting. A product demo, explainer or promo made to be watched as a video goes to the Video route (`routes/video.md`).
 
 ## 7. Reduced motion and the still
 

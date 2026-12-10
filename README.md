@@ -15,6 +15,7 @@ An agent skill that turns Claude Code, Codex, OpenCode, Cursor or Gemini CLI int
 - **Designs game interfaces:** HUDs, menus, inventories, settings and full UI kits, with gamepad navigation and accessibility, for the web, Unity, Unreal or Godot.
 - **Runs a whole studio** from a one-line idea: concept, three directions sketched as real first screens on a comparison board, logo, palette, type, copy, imagery, the site, and a live tweaks panel to steer the result by hand.
 - **Designs motion** that reads as decided, not defaulted: micro-interactions, transitions, toast stacks, list reorders, scroll stories, choreographed heroes, animated logos and 3 to 10 second product intros, timed by role and distance with a motion character per brand, exportable as Lottie. A runtime checker proves the animations run (filmstrip, jank, reduced-motion leaks, sameness) and a static lint catches the motion tells generated pages share.
+- **Makes motion-graphics videos** rendered from code to MP4: a calm 45 to 90 second product demo, a 10 to 30 second one-take story, a 12 to 20 second hype promo, B-roll timed to the words of a talking-head video, a measured sound pass with a bundled CC0 effects library, and separating a person or product from the background of footage on your own machine.
 - **Refines** existing UI with 21 commands: `deslop`, `critique`, `audit`, `polish`, `bolder`, `quieter`, `distill`, `harden`, `adapt`, `animate`, `colorize`, `typeset`, `clarify`, `onboard`, `delight`, `overdrive`, `optimize`, `document`, `vary`, `push`, `tweaks`.
 
 ## Install
@@ -43,7 +44,7 @@ node install.mjs
 
 **Other installers:** `npx skills add alexchwoj/atelier-skill` or `gemini skills install https://github.com/alexchwoj/atelier-skill.git --path atelier`.
 
-Optional: Node 22+ and Chrome for the screenshot and motion checkers, Lottie previews and media contact sheets, `npm i -g opentype.js` for logo export.
+Optional: Node 22+ and Chrome for the screenshot and motion checkers, Lottie previews and media contact sheets, `npm i -g opentype.js` for logo export. Videos need Node 22+, ffmpeg and Chrome (`node atelier/video/kit/doctor.mjs` checks them); the sound pass and object separation also need Python 3.10+ and install their libraries (librosa, SAM 2) into a folder in your project. Music comes from your own Epidemic Sound account: Atelier tells you what to search for and builds the video on the track you pick.
 
 **Media search.** Real photos come from the bundled library, Openverse and Wikimedia Commons with no setup. For the best stock photographs and free video, add any of these free keys to your environment: `PEXELS_API_KEY` ([pexels.com/api](https://www.pexels.com/api/)), `PIXABAY_API_KEY` ([pixabay.com/api/docs](https://pixabay.com/api/docs/)), `UNSPLASH_ACCESS_KEY` ([unsplash.com/developers](https://unsplash.com/developers)).
 

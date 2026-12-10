@@ -236,10 +236,10 @@
     </div>
   </section>
 
-  <section class="film wrap" aria-label="Atelier in 30 seconds">
+  <section class="film wrap" aria-label="Atelier in 43 seconds">
     <div class="player" id="player" data-state="idle">
-      <video src="video/atelier.mp4" poster="video/poster.jpg" width="1920" height="1080" playsinline preload="none" aria-label="Atelier promo: four businesses, the same AI page without Atelier, then their own brand with it"></video>
-      <button type="button" class="p-big"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.8-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" fill="currentColor"/></svg><span class="p-big-t">Watch the film · 0:30</span></button>
+      <video src="video/atelier.mp4" poster="video/poster.jpg" width="1920" height="1080" playsinline preload="none" aria-label="Atelier film: the same prompts built by a plain AI, then by Atelier: websites, logos, game UI and deslop, in one take"></video>
+      <button type="button" class="p-big"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.8-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" fill="currentColor"/></svg><span class="p-big-t">Watch the film · 0:43</span></button>
       <div class="p-bar">
         <button type="button" class="p-btn p-play" aria-label="Play">
           <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.8-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" fill="currentColor"/></svg>
@@ -733,7 +733,7 @@
     const mute = box.querySelector('.p-mute'), full = box.querySelector('.p-full');
     const fmt = (s) => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
     const toggle = () => { v.paused || v.ended ? v.play().catch(() => {}) : v.pause(); };
-    const state = (s) => { box.dataset.state = s; const p = s === 'playing'; play.setAttribute('aria-label', p ? 'Pause' : 'Play'); big.querySelector('.p-big-t').textContent = s === 'ended' ? 'Watch again' : 'Watch the film · 0:30'; };
+    const state = (s) => { box.dataset.state = s; const p = s === 'playing'; play.setAttribute('aria-label', p ? 'Pause' : 'Play'); big.querySelector('.p-big-t').textContent = s === 'ended' ? 'Watch again' : 'Watch the film · 0:43'; };
     const tick = () => {
       const d = v.duration || 0, t = v.currentTime || 0;
       cur.textContent = fmt(t); dur.textContent = fmt(d);
